@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class = "top-bar">
+        <button class="back-btn" onclick="history.back()">←</button>
+        <h1>Payment</h1>
+    </div>
+
+    <div class="payment-container">
+        <div class = "payment-card">
+            <p>Total Amount</p>
+            <h2 id="payment-total">₹0</h2>
+        </div>
+
+        <div class="payment-methods">
+            <h3>Select Payment Method</h3>
+            <button class="payment-option" onclick="selectPayment(this)">
+                Google Pay
+            </button>
+
+            <button class="payment-option" onclick="selectPayment(this)">
+                PhonePe
+            </button>
+
+            <button class="payment-option" onclick="selectPayment(this)">
+                Paytm
+            </button>
+
+            <button class="payment-option" onclick="selectPayment(this)">
+                PayPal
+            </button>
+            
+            <button class="payment-option">Credit/Debit</button>
+
+        </div>
+
+        <button class="place-order-btn" onclick="placeOrder()">
+            Place Order
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

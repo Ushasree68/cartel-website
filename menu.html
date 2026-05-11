@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="menu-page">
+
+    <h1 class="title">Cartel</h1>
+    <p class="subtitle">Cafe & Bistro</p>
+
+    <div class="menu-container">
+
+        <div class="item" onclick="openCategory('beverages')">
+            <img src="images/beverage.jpg" alt="">
+            <p>Beverages</p>
+        </div>
+
+        <div class="item" onclick="openCategory('breakfast')">
+            <img src="images/breakfast.jpg" alt="">
+            <p>Breakfast</p>
+        </div>
+
+
+        <div class="item" onclick="openCategory('soupsAndSalads')">
+            <img src="images/soups.jpg" alt="">
+            <p>Soups & Salads</p>
+        </div>
+
+        <div class="item" onclick="openCategory('starters')">
+            <img src="images/starters.jpg" alt="">
+            <p>Starters</p>
+        </div>
+
+        <div class="item" onclick="openCategory('maincourse')">
+            <img src="images/main course.jpg" alt="">
+            <p>Main Course</p>
+        </div>
+
+        <!-- <div class="item" onclick="openCategory('continental')">
+            <img src="images/pizza.jpg" alt="">
+            <p>Continental</p>
+        </div> -->
+
+        <div class="item" onclick="openCategory('desserts')">
+            <img src="images/desserts.jpg" alt="">
+            <p>Desserts</p>
+        </div>
+
+        <div class="item" onclick="openCategory('specials')">
+            <img src="images/specials.jpg" alt="">
+            <p>Specials</p>
+        </div>
+    </div>
+
+    
+        <!-- Floating cart icon -->
+        <div class="cart-icon" onclick="goToCart()">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    
+
+
+    <script src="script.js"></script>
+</body>
+</html>

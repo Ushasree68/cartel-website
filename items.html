@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Items</title>
+        <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top bar -->
+    <div class="top-bar">
+        <span class="back-btn" onclick="goBack()">←</span>
+        <h2 class="page-title" id="category-title"></h2>
+    </div>
+
+    <!-- Item container -->
+    <div id="items-container" class="items-container"></div>
+
+    <!-- Floating cart icon -->
+    <div class="cart-icon" onclick="goToCart()">
+       🛒 <span id="cart-count">0</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
